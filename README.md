@@ -32,7 +32,7 @@ The goal is to design a secure, scalable, and logically segmented network that s
 
 ## Project Status
 
-**Status:** Planning and design
+**Status:** Network design and documentation in progress
 
 The project is being developed in stages, starting with network requirements and documentation, followed by topology design, simulation, configuration, and testing.
 
